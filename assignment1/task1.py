@@ -1,0 +1,10 @@
+a=float(input("Enter a  1 number: "));
+b=float(input("Enter a 2 number: "));
+sum=a+b;
+substraction=a-b;
+multiplication=a*b;
+division=a/b;
+print("addition:",sum);
+print("subtraction:",substraction);
+print("multiplication:",multiplication);
+print("division:",division);
